@@ -44,7 +44,7 @@ do {
 
     const ranges = [];
     if (f['Sauces'])       ranges.push('sauces');
-    if (f['Smoothies'])    ranges.push('smoothies');
+   
     if (f['Lean & Loud'])  ranges.push('lean');
 
     out.push({
